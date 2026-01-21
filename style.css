@@ -1,0 +1,476 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: 'Roboto', sans-serif;
+}
+.container{
+    width: 100%;
+    min-height: 400vh;
+    background-color: white;
+}
+.container header{
+    width: 100%;
+    height: 800px;
+}
+header nav{
+    width: 100%;
+    height: 150px;
+    display: flex;
+    justify-content: space-between;
+}
+header nav img{
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    top: 50px;
+    left: 100px;
+}
+header nav h1{
+    color: #230B59;
+    position: absolute;
+    top: 48px;
+    left: 150px;
+    font-size: 45px;
+}
+header nav ul{
+    display: flex;
+    gap: 50px;
+    font-size: 15px;
+    position: absolute;
+    top: 70px;
+    left: 600px;
+}
+header nav .chek1{
+    width: 100px;
+    height: 45px;
+    background-color: transparent;
+    color: #230B59;
+    border: 2px solid #230B59;
+    border-radius: 7px;
+    position: absolute;
+    right: 300px;
+    top: 55px;
+    cursor: pointer;
+}
+header nav .chek2{
+    width: 150px;
+    height: 45px;
+    background-color: #4840BB;
+    color: white;
+    border: 2px solid transparent;
+    border-radius: 7px;
+    position: absolute;
+    top: 55px;
+    right: 120px;
+    font-size: medium;
+    cursor: pointer;
+}
+header .headerlogo{
+    margin-left: 100px;
+}
+header .soz1{
+    font-size: 50px;
+    color: #230B59;
+    font-weight: 500;
+    width: 300px;
+    position: absolute;
+    left: 900px;
+    top: 280px;
+}
+header .lorem1{
+    font-size: 20px;
+    font-weight: 100;
+    width: 300px;
+    position: absolute;
+    left: 900px;
+    top: 450px;
+}
+header .chek3{
+    width: 150px;
+    height: 45px;
+    background-color: #4840BB;
+    color: white;
+    border: 2px solid transparent;
+    border-radius: 7px;
+    position: absolute;
+    top: 600px;
+    left: 900px;
+    font-size: medium;
+    cursor: pointer;
+}
+header .reklama{
+    margin-left: 35px;
+}
+/* -------------------------------------main qismiga utdik------------------------------------------------------------------------*/
+.container main{
+    width: 100%;
+    height: 4400px;
+}
+main .titl{
+    font-weight: 400;
+    font-size: 56px;
+    line-height: 60px;
+    letter-spacing: 3px;
+    font-family: Roboto;
+    color: #230B59;
+    width: 328px;
+    margin-top: 110px;
+    margin-left: 150px;
+}
+main .mainrasm1{
+    position: absolute;
+    top: 790px;
+    left: 580px;
+}
+main .lorem2{
+    color: #230B59;
+    width: 400px;
+    text-align: justify;
+    margin-left: 150px;
+}
+main .chek3{
+    width: 150px;
+    height: 50px;
+    background-color: #4840BB;
+    color: white;
+    border: 2px solid transparent;
+    border-radius: 7px;
+    position: absolute;
+    top: 1345px;
+    left: 150px;
+    font-size: medium;
+    cursor: pointer;
+}
+main .soz5{
+    position: absolute;
+    top: 1360px;
+    left: 350px;
+}
+main .mainrasm2{
+    position: absolute;
+    left: 140px;
+    top: 1550px;
+}
+main .titl2{
+    font-weight: 400;
+    font-size: 56px;
+    line-height: 60px;
+    letter-spacing: 3px;
+    font-family: Roboto;
+    color: #230B59;
+    width: 358px;
+    position: absolute;
+    top: 1700px;
+    right: 200px;
+}
+main .lorem3{
+    color: #230B59;
+    width: 400px;
+    text-align: justify;
+    position: absolute;
+    top: 2010px;
+    right: 160px;
+}
+main .chek4{
+    width: 150px;
+    height: 50px;
+    background-color: #4840BB;
+    color: white;
+    border: 2px solid transparent;
+    border-radius: 7px;
+    position: absolute;
+    top: 2100px;
+    right: 410px;
+    font-size: medium;
+    cursor: pointer;
+}
+main .soz6{
+    position: absolute;
+    top: 2115px;
+    right: 250px;
+}
+main .qism1{
+    width: 100%;
+    height: 600px;
+    background-color: #4840BB;
+    margin-top: 1100px;
+}
+main .qism1 img{
+    position: absolute;
+    left: 800px;
+    margin-top: 50px;
+}
+main .qism1 .soz7{
+    color: white;
+    font-size: 50px;
+    font-weight: 100;
+    width: 270px;
+    position: absolute;
+    left: 210px;
+    margin: 80px;
+}
+main .qism1 .lorem4{
+    width: 380px;
+    color: white;
+    margin-left: 290px;
+    position: absolute;
+    top: 2755px;
+    font-weight: 100;
+}
+main .qism2{
+    width: 100%;
+    height: 600px;
+    background-color: #230B59;
+}
+main .qism2 .box1{
+    width: 400px;
+    height: 450px;
+    position: absolute;
+    left: 105px;
+    border-radius: 6px;
+    margin-top: 300px;
+    background-color: white;
+    transition: 0.5s;
+}
+main .qism2 .box2{
+    width: 400px;
+    height: 450px;
+    position: absolute;
+    left: 550px;
+    border-radius: 6px;
+    margin-top: 300px;
+    background-color: white;
+    transition: 0.5s;
+}
+main .qism2 .box3{
+    width: 400px;
+    height: 450px;
+    position: absolute;
+    left: 1000px;
+    border-radius: 6px;
+    margin-top: 300px;
+    background-color: white;
+    transition: 0.5s;
+}
+main .qism2 .box1 h1{
+    width: 400px;
+    color: #230B59;
+    font-weight: 100;
+    padding-left: 40px;
+    font-size: 40px;
+    padding-top: 100px;
+}
+main .qism2 .box2 h1{
+    width: 400px;
+    color: #230B59;
+    font-weight: 100;
+    padding-left: 40px;
+    font-size: 40px;
+    padding-top: 100px;
+}
+main .qism2 .box3 h1{
+    width: 400px;
+    color: #230B59;
+    font-weight: 100;
+    padding-left: 40px;
+    font-size: 40px;
+    padding-top: 100px;
+}
+main .gul{
+    margin-left: 450px;
+    margin-top: 150px;
+}
+main .soz9{
+    color: #230B59;
+    font-size: 50px;
+    font-weight: 100;
+    width: 700px;
+    margin-top: 100px;
+    margin-left: 400px;
+    text-align: center;
+}
+main .soz9 span{
+    font-weight: 600;
+}
+main .reklama2{
+    margin-top: 250px;
+    margin-left: 150px;
+}
+main .box1 h5{
+    color: #230B59;
+    padding-left: 40px;
+    position: absolute;
+    top: 60px;
+}
+main .box2 h5{
+    color: #230B59;
+    padding-left: 40px;
+    position: absolute;
+    top: 60px;
+}
+main .box3 h5{
+    color: #230B59;
+    padding-left: 40px;
+    position: absolute;
+    top: 60px;
+}
+main .box3 h6{
+    color: #230B59;
+    position: absolute;
+    top:350px;
+    padding-left: 40px;
+}
+main .box2 h6{
+    color: #230B59;
+    position: absolute;
+    top:350px;
+    padding-left: 40px;
+}
+main .box1 h6{
+    color: #230B59;
+    position: absolute;
+    top:400px;
+    padding-left: 40px;
+}
+main .box1:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+main .box2:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+main .box3:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+main .reksoz{
+    color: #230B59;
+    position: absolute;
+    top: 4780px;
+    left: 660px;
+    font-size: 15px;
+    font-weight: 100;
+}
+/* ........................................footer qismin yasemiz....................................... */
+footer{
+    width: 100%;
+    height: 930px;
+    background-color: #230B59;
+}
+footer img{
+    width: 40px;
+    height: 35px;
+    margin-top: 80px;
+    margin-left: 50px;
+}
+footer h1{
+    color: white;
+    margin-left: 100px;
+    margin-top: -40px;
+}
+footer .footer1 ul a{
+    color: white;
+    line-height: 60px;
+}
+footer .footer1 ul{
+    margin-top: -50px;
+    margin-left: 800px;
+}
+footer .footer2 ul a{
+    color: white;
+    line-height: 60px;
+}
+footer .footer2 ul{
+    margin-top: -180px;
+    margin-left: 1000px;
+}
+footer .footer3 ul a{
+    color: white;
+    line-height: 60px;
+}
+footer .footer3 ul{
+    margin-top: -180px;
+    margin-left: 1150px;
+}
+footer .footer4 ul a{
+    color: white;
+    line-height: 60px;
+}
+footer .footer4  ul{
+    margin-top: -180px;
+    margin-left: 1320px;
+}
+footer .chiziq{
+    color: white;
+    margin-left: 70px;
+}
+footer .lorem1 {
+    color: #B7B7C0;
+    font-size: small;
+    margin-top: 30px;
+    margin-left: 70px;
+}
+footer .lorem2 {
+    color: #B7B7C0;
+    font-size: small;
+    margin-top: 20px;
+    margin-left: 70px;
+}
+footer .lorem3 {
+    color: #B7B7C0;
+    font-size: small;
+    margin-top: 20px;
+    margin-left: 70px;
+}
+footer .lorem4 {
+    color: #B7B7C0;
+    font-size: small;
+    margin-top: 60px;
+    margin-left: 70px;
+}
+footer .lorem5 {
+    color: #B7B7C0;
+    font-size: small;
+    margin-top: 20px;
+    margin-left: 70px;
+}
+footer .lorem6 {
+    color: #B7B7C0;
+    font-size: small;
+    margin-top: 20px;
+    margin-left: 70px;
+}
+footer .lorem7 {
+    color: #B7B7C0;
+    font-size: small;
+    margin-top: 20px;
+    margin-left: 70px;
+}
+footer .lorem8 {
+    color: #B7B7C0;
+    font-size: small;
+    margin-top: 20px;
+    margin-left: 70px;
+}
+footer .lorem9 {
+    color: #B7B7C0;
+    font-size: small;
+    margin-top: 20px;
+    margin-left: 70px;
+}
+footer .lorem10 {
+    color: #B7B7C0;
+    font-size: small;
+    margin-top: 20px;
+    margin-left: 70px;
+}
+footer .lorem11 {
+    color: #B7B7C0;
+    font-size: small;
+    margin-top: 20px;
+    margin-left: 70px;
+}
